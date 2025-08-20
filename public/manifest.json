@@ -1,0 +1,21 @@
+{
+  "short_name": "Aftab's Portfolio",
+  "name": "Aftab's Portfolio",
+  "icons": [
+   
+    {
+      "src": "A.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "A.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#ffffff"
+}
